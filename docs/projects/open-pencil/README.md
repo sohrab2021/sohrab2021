@@ -45,7 +45,8 @@ Support varies by format, model, provider, and environment. File-format support 
 3. **Figma round-tripping:** test Auto Layout, components, variants, overrides, fonts, text, copy/paste, save/reopen, and exports with representative files.
 4. **Large documents and WASM stability:** validate memory use, save/recovery, undo/redo, and export under realistic workloads.
 5. **Cross-platform automation:** verify CLI/MCP and file-opening behavior on Windows, macOS, and Linux.
-6. **Licensing:** the repository metadata identifies MIT at the top level, while `packages/cloud/LICENSE` contains Apache-2.0 terms. Check the exact package, assets, and dependencies before redistribution.
+6. **Privacy and telemetry:** the upstream README says official builds send one anonymous ping per day and share usage statistics only with consent. Review the [privacy page](https://openpencil.dev/overview/privacy) and the settings of the exact build before organizational use.
+7. **Licensing:** the repository metadata identifies MIT at the top level, while `packages/cloud/LICENSE` contains Apache-2.0 terms. Check the exact package, assets, and dependencies before redistribution.
 
 ## Naming clarification
 

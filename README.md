@@ -55,6 +55,9 @@ A collection of practical guides covering AI engineering, open-source tools, com
 
 - **[CineMoy — Technical Audit](docs/projects/cinemoy/technical-audit-fa.md)** — static code review with prioritized security, Docker persistence, streaming, and CI recommendations; includes a maintainer-ready summary.
 
+
+- **[OpenPencil — independent technical overview](docs/projects/open-pencil/README.md)** · [فارسی](docs/projects/open-pencil/technical-audit-fa.md) · [Deutsch](docs/projects/open-pencil/README.de.md) — independent review of capabilities, Figma interoperability, RTL/fonts, privacy, licensing, and practical validation.
+
 - **[OpenPencil — independent technical overview](docs/projects/open-pencil/README.md)** — an evidence-based review of the AI-native design editor, its programmable interfaces, Figma interoperability, RTL/font risks, licensing, and practical validation checklist. The detailed Persian audit is available alongside it.
 
 ## Currently Exploring

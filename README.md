@@ -68,3 +68,5 @@ Found a broken link, outdated detail, useful project, or technical correction? P
 <sub>Maintained by <a href="https://github.com/sohrab2021">Sohrab</a> · Open-source knowledge, shared responsibly.</sub>
 
 </div>
+
+[Brand guide](BRAND.md) · [Contribution guide](CONTRIBUTING.md)

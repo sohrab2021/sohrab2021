@@ -55,6 +55,9 @@
 
 - **[CineMoy — بررسی فنی و پیشنهاد اصلاحات](docs/projects/cinemoy/technical-audit-fa.md)** — بازبینی ایستای کد نسخه 0.3.5 با اولویت‌بندی مشکلات امنیتی، Docker، استریم و CI؛ همراه با متن آماده ارائه به توسعه‌دهنده اصلی.
 
+
+- **[OpenPencil — بررسی فنی فارسی](docs/projects/open-pencil/technical-audit-fa.md)** · [English](docs/projects/open-pencil/README.md) · [Deutsch](docs/projects/open-pencil/README.de.md) — ارزیابی مستقل قابلیت‌ها، سازگاری Figma، فارسی و RTL، حریم خصوصی، مجوزها و آزمون‌های ضروری.
+
 - **[OpenPencil — بررسی فنی و ارزیابی فارسی](docs/projects/open-pencil/technical-audit-fa.md)** — ارزیابی مستقل و به‌روز ویرایشگر طراحی AI-native؛ شامل قابلیت‌های تأییدشده، سازگاری Figma، مشکلات RTL و فونت، مجوزها و چک‌لیست تست. [معرفی انگلیسی](docs/projects/open-pencil/README.md).
 
 ## موضوعات در حال بررسی

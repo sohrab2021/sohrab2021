@@ -35,9 +35,10 @@ I enjoy building practical software and exploring how modern technologies can so
 
 ## Practical AI & Engineering Guides
 
-گزیده‌ای فارسی و کاربردی از الگوها و منابع متن‌باز؛ الهام‌گرفته از [Awesome GPT‑6.3 Astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra)، با بازنویسی مستقل، پیوند به منابع اصلی و تمرکز بر بازتولیدپذیری.
+مجموعه‌ای از راهنماهای فارسی و کاربردی درباره مهندسی هوش مصنوعی، عامل‌ها، ابزارهای متن‌باز، بینایی ماشین و استقرار امن؛ با بازنویسی مستقل، پیوند به منابع اصلی و تمرکز بر کاربرد عملی.
 
 - **[راهنمای مهندسی AI](docs/ai-engineering-playbook-fa.md)** — workflow عامل‌های کدنویس، پرامپت‌های عملی، طراحی وب، RAG و توسعه مرحله‌ای.
+- **[زیست‌بوم ابزارهای متن‌باز هوش مصنوعی](docs/open-source-ai-ecosystem-fa.md)** — مقایسه و انتخاب OpenClaw، Hermes، AutoGPT، Ollama، n8n، Dify، RAGFlow، Firecrawl و OpenCode؛ همراه با مسیر پیاده‌سازی و نکات امنیتی.
 - **[منابع منتخب](docs/curated-resources-fa.md)** — ابزارها و پروژه‌های متن‌باز برای Codex، Three.js، Blender، Remotion، Manim و MCP.
 - **[بینایی ماشین و آب هوشمند](docs/computer-vision-and-smart-water-fa.md)** — معماری مرجع، پایش تصویری، GIS، IoT و معیارهای ارزیابی.
 - **[امنیت و کنترل کیفیت AI](docs/evaluation-security-quality-fa.md)** — ارزیابی مدل، امنیت عامل‌ها، تست و چک‌لیست انتشار.

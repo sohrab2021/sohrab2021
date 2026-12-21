@@ -58,7 +58,6 @@
 
 - **[OpenPencil — بررسی فنی فارسی](docs/projects/open-pencil/technical-audit-fa.md)** · [English](docs/projects/open-pencil/README.md) · [Deutsch](docs/projects/open-pencil/README.de.md) — ارزیابی مستقل قابلیت‌ها، سازگاری Figma، فارسی و RTL، حریم خصوصی، مجوزها و آزمون‌های ضروری.
 
-- **[OpenPencil — بررسی فنی و ارزیابی فارسی](docs/projects/open-pencil/technical-audit-fa.md)** — ارزیابی مستقل و به‌روز ویرایشگر طراحی AI-native؛ شامل قابلیت‌های تأییدشده، سازگاری Figma، مشکلات RTL و فونت، مجوزها و چک‌لیست تست. [معرفی انگلیسی](docs/projects/open-pencil/README.md).
 
 ## موضوعات در حال بررسی
 

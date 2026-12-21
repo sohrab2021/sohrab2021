@@ -40,7 +40,7 @@ I enjoy building practical software and exploring how modern technologies can so
 A collection of practical guides covering AI engineering, open-source tools, computer vision, and secure deployment. Detailed technical articles are currently available primarily in Persian.
 
 - **[AI Engineering Playbook](docs/ai-engineering-playbook-fa.md)** — coding-agent workflows, prompting, web design, RAG, and iterative development.
-- **[Open-Source AI Ecosystem](docs/open-source-ai-ecosystem-fa.md)** — an applied guide to OpenClaw, Hermes, AutoGPT, Ollama, n8n, Dify, RAGFlow, Firecrawl, and OpenCode.
+- **[Open-Source AI Ecosystem](docs/open-source-ai-ecosystem-fa.md)** — a practical guide to AI agents (OpenClaw, Hermes, AutoGPT), local inference (Ollama, llama.cpp), automation (n8n), LLM apps (Dify), RAG (RAGFlow), web extraction (Firecrawl), coding agents (OpenCode), and learning resources (Awesome LLM Apps, Awesome AI Tools, Prompts.chat).
 - **[Curated Resources](docs/curated-resources-fa.md)** — open-source tools and projects for Codex, Three.js, Blender, Remotion, Manim, and MCP.
 - **[Computer Vision & Smart Water](docs/computer-vision-and-smart-water-fa.md)** — reference architecture, visual monitoring, GIS, IoT, and evaluation metrics.
 - **[AI Security & Quality](docs/evaluation-security-quality-fa.md)** — model evaluation, agent security, testing, and release checklists.

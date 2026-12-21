@@ -35,15 +35,23 @@
 | [Telegram AI Agent](https://github.com/sohrab2021/talk-to-girlfriend-ai) | دستیار آزمایشی تلگرام با تمرکز بر هوش مصنوعی و بازیابی معنایی. |
 | [V2Ray for Doprax](https://github.com/sohrab2021/V2ray-for-Doprax) | مخزن استقرار و راه‌اندازی V2Ray روی Doprax. |
 
+## مهارت ویدئوی معرفی محصول و وب‌سایت
+
+- **[Launch Video Skill](docs/launch-video/README.md)** — گردش‌کار چندزبانه برای ساخت ویدئوی محصول مبتنی بر شواهد، ضبط واقعی رابط کاربری، طراحی حرکت، حفاظت از حریم خصوصی، دارایی‌های دارای مجوز و تحویل MP4 تأییدشده؛ در ۱۰ زبان.
+
 ## راهنماهای مهندسی و هوش مصنوعی
 
 مجموعه‌ای از راهنماهای فارسی درباره مهندسی هوش مصنوعی، ابزارهای متن‌باز، بینایی ماشین و استقرار امن؛ با تمرکز بر کاربرد عملی و ارجاع به منابع اصلی.
 
 - **[راهنمای مهندسی AI](docs/ai-engineering-playbook-fa.md)** — گردش‌کار عامل‌های کدنویس، پرامپت، طراحی وب، RAG و توسعه مرحله‌ای.
-- **[زیست‌بوم ابزارهای متن‌باز هوش مصنوعی](docs/open-source-ai-ecosystem-fa.md)** — راهنمای عامل‌ها (OpenClaw، Hermes، AutoGPT)، اجرای محلی مدل (Ollama و llama.cpp)، اتوماسیون (n8n)، ساخت برنامه LLM (Dify)، RAG (RAGFlow)، استخراج وب (Firecrawl)، عامل کدنویسی (OpenCode) و منابع آموزشی (Awesome LLM Apps، Awesome AI Tools و Prompts.chat).
+- **[زیست‌بوم ابزارهای متن‌باز هوش مصنوعی](docs/open-source-ai-ecosystem-fa.md)** — راهنمای عامل‌ها (OpenClaw، Hermes، AutoGPT)، اجرای محلی مدل (Ollama و llama.cpp)، اتوماسیون (n8n)، ساخت برنامه LLM (Dify)، RAG (RAGFlow)، استخراج وب (Firecrawl)، عامل کدنویسی (OpenCode) و منابع آموزشی.
 - **[منابع منتخب](docs/curated-resources-fa.md)** — ابزارها و پروژه‌های متن‌باز برای Codex، Three.js، Blender، Remotion، Manim و MCP.
 - **[بینایی ماشین و آب هوشمند](docs/computer-vision-and-smart-water-fa.md)** — معماری مرجع، پایش تصویری، GIS، IoT و معیارهای ارزیابی.
 - **[امنیت و کنترل کیفیت AI](docs/evaluation-security-quality-fa.md)** — ارزیابی مدل، امنیت عامل‌ها، تست و چک‌لیست انتشار.
+
+## بررسی پروژه‌های متن‌باز
+
+- **[CineMoy — راهنمای ۱۰ زبانه](docs/projects/cinemoy/README.md)** — معرفی مستقل و چندزبانه یک پخش‌کننده چندسکویی فیلم و سریال، همراه با قابلیت‌ها، محیط‌های پشتیبانی‌شده، ارجاع به راه‌اندازی، ملاحظات حریم خصوصی و پیوند مخزن اصلی. این مطلب راهنماست و نسخه رسمی یا فورک CineMoy نیست.
 
 ## موضوعات در حال بررسی
 

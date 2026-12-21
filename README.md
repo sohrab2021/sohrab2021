@@ -33,9 +33,14 @@ I enjoy building practical software and exploring how modern technologies can so
 | [Telegram AI Agent](https://github.com/sohrab2021/talk-to-girlfriend-ai) | An experimental Telegram assistant exploring AI and semantic retrieval. |
 | [V2Ray for Doprax](https://github.com/sohrab2021/V2ray-for-Doprax) | A deployment-oriented repository for a V2Ray setup on Doprax. |
 
-## Practical Guides
+## Practical AI & Engineering Guides
 
-- **[راهنمای کاربردی مهندسی AI (فارسی)](docs/ai-engineering-playbook-fa.md)** — گزیده منابع و الگوهای عملی برای توسعه وب، عامل‌ها، RAG، بینایی ماشین و بازبینی کد.
+گزیده‌ای فارسی و کاربردی از الگوها و منابع متن‌باز؛ الهام‌گرفته از [Awesome GPT‑6.3 Astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra)، با بازنویسی مستقل، پیوند به منابع اصلی و تمرکز بر بازتولیدپذیری.
+
+- **[راهنمای مهندسی AI](docs/ai-engineering-playbook-fa.md)** — workflow عامل‌های کدنویس، پرامپت‌های عملی، طراحی وب، RAG و توسعه مرحله‌ای.
+- **[منابع منتخب](docs/curated-resources-fa.md)** — ابزارها و پروژه‌های متن‌باز برای Codex، Three.js، Blender، Remotion، Manim و MCP.
+- **[بینایی ماشین و آب هوشمند](docs/computer-vision-and-smart-water-fa.md)** — معماری مرجع، پایش تصویری، GIS، IoT و معیارهای ارزیابی.
+- **[امنیت و کنترل کیفیت AI](docs/evaluation-security-quality-fa.md)** — ارزیابی مدل، امنیت عامل‌ها، تست و چک‌لیست انتشار.
 
 ## Currently Exploring
 

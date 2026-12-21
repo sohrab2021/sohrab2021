@@ -7,7 +7,7 @@
 
 **Turning ideas into practical, real-world software.**
 
-[GitHub](https://github.com/sohrab2021)
+[GitHub](https://github.com/sohrab2021) · [Repositories](https://github.com/sohrab2021?tab=repositories)
 
 </div>
 
@@ -15,29 +15,29 @@
 
 ## About
 
-I enjoy building practical software and exploring how modern technologies can solve real problems. My interests include applied AI, intelligent agents, computer vision, full-stack development, knowledge systems, and self-hosted infrastructure.
+I enjoy building practical software and exploring how modern technologies can solve real-world problems. My interests include applied AI, intelligent agents, computer vision, full-stack development, knowledge systems, and self-hosted infrastructure.
 
-## Areas of Focus
+## Focus Areas
 
 - **Applied AI & AI Agents** — LLM integration, tool use, and agent workflows.
 - **Computer Vision** — visual understanding and image-processing applications.
 - **Full-Stack Development** — user-focused applications and maintainable software.
-- **Knowledge Systems** — retrieval-augmented generation (RAG) and semantic search.
+- **Knowledge Systems** — retrieval-augmented generation (RAG), semantic search, and structured knowledge.
 - **Automation & Infrastructure** — Linux, Docker, and self-hosted services.
 
-## Selected Public Projects
+## Selected Projects
 
-| Project | Description |
+| Project | Overview |
 |---|---|
 | [IRC Chat](https://github.com/sohrab2021/irc-chat) | A lightweight, self-hosted chat system inspired by classic IRC. |
-| [Telegram AI Agent](https://github.com/sohrab2021/talk-to-girlfriend-ai) | An experimental Telegram assistant using AI and semantic retrieval. |
-| [V2ray for Doprax](https://github.com/sohrab2021/V2ray-for-Doprax) | A deployment-oriented repository for a V2Ray setup on Doprax. |
+| [Telegram AI Agent](https://github.com/sohrab2021/talk-to-girlfriend-ai) | An experimental Telegram assistant exploring AI and semantic retrieval. |
+| [V2Ray for Doprax](https://github.com/sohrab2021/V2ray-for-Doprax) | A deployment-oriented repository for a V2Ray setup on Doprax. |
 
-## Current Learning & Exploration
+## Currently Exploring
 
-- Practical AI agent architectures
+- Practical AI agent architectures and tool integrations
 - Computer vision applications
-- Retrieval-augmented generation (RAG)
+- Retrieval-augmented generation and semantic search
 - Reliable testing, documentation, and deployment
 - Self-hosted AI infrastructure
 

@@ -35,15 +35,23 @@ Ich entwickle gerne praktische Software und beschäftige mich damit, wie moderne
 | [Telegram AI Agent](https://github.com/sohrab2021/talk-to-girlfriend-ai) | Ein experimenteller Telegram-Assistent mit Fokus auf KI und semantischen Abruf. |
 | [V2Ray for Doprax](https://github.com/sohrab2021/V2ray-for-Doprax) | Ein Repository zur Bereitstellung einer V2Ray-Umgebung auf Doprax. |
 
+## Website- und Produktvideo-Skill
+
+- **[Launch Video Skill](docs/launch-video/README.md)** — mehrsprachiger Workflow für faktenbasierte Produktvideos mit echten UI-Aufnahmen, Motion Design, Datenschutz, lizenzierten Assets und geprüftem MP4-Export; in 10 Sprachen.
+
 ## Leitfäden zu KI und Softwareentwicklung
 
 Eine Sammlung praxisorientierter Leitfäden zu KI-Engineering, Open-Source-Werkzeugen, Computer Vision und sicherem Betrieb. Die ausführlichen Fachbeiträge sind derzeit überwiegend auf Persisch verfügbar.
 
 - **[AI Engineering Playbook](docs/ai-engineering-playbook-fa.md)** — Workflows für Coding-Agenten, Prompting, Webdesign, RAG und iterative Entwicklung.
-- **[Open-Source-KI-Ökosystem](docs/open-source-ai-ecosystem-fa.md)** — Praxisleitfaden zu Agenten (OpenClaw, Hermes, AutoGPT), lokaler Inferenz (Ollama, llama.cpp), Automatisierung (n8n), LLM-Anwendungen (Dify), RAG (RAGFlow), Web-Extraktion (Firecrawl), Coding-Agenten (OpenCode) und Lernressourcen (Awesome LLM Apps, Awesome AI Tools, Prompts.chat).
+- **[Open-Source-KI-Ökosystem](docs/open-source-ai-ecosystem-fa.md)** — Praxisleitfaden zu Agenten, lokaler Inferenz, Automatisierung, LLM-Anwendungen, RAG, Web-Extraktion und Coding-Agenten.
 - **[Ausgewählte Ressourcen](docs/curated-resources-fa.md)** — Open-Source-Werkzeuge und Projekte für Codex, Three.js, Blender, Remotion, Manim und MCP.
 - **[Computer Vision und Smart Water](docs/computer-vision-and-smart-water-fa.md)** — Referenzarchitektur, visuelle Überwachung, GIS, IoT und Evaluationsmetriken.
 - **[KI-Sicherheit und Qualitätssicherung](docs/evaluation-security-quality-fa.md)** — Modellevaluation, Agentensicherheit, Tests und Release-Checklisten.
+
+## Open-Source-Projektübersichten
+
+- **[CineMoy — Leitfaden in 10 Sprachen](docs/projects/cinemoy/README.md)** — eine unabhängig erstellte, mehrsprachige Übersicht eines plattformübergreifenden Media-Players mit Funktionen, unterstützten Umgebungen, Installationshinweisen, Datenschutzaspekten und Link zum Originalprojekt. Dies ist ein Leitfaden, kein offizielles CineMoy-Repository und kein offizieller Fork.
 
 ## Aktuelle Themen
 

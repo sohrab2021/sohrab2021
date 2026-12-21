@@ -40,7 +40,7 @@ Ich entwickle gerne praktische Software und beschäftige mich damit, wie moderne
 Eine Sammlung praxisorientierter Leitfäden zu KI-Engineering, Open-Source-Werkzeugen, Computer Vision und sicherem Betrieb. Die ausführlichen Fachbeiträge sind derzeit überwiegend auf Persisch verfügbar.
 
 - **[AI Engineering Playbook](docs/ai-engineering-playbook-fa.md)** — Workflows für Coding-Agenten, Prompting, Webdesign, RAG und iterative Entwicklung.
-- **[Open-Source-KI-Ökosystem](docs/open-source-ai-ecosystem-fa.md)** — Überblick über OpenClaw, Hermes, AutoGPT, Ollama, n8n, Dify, RAGFlow, Firecrawl und OpenCode.
+- **[Open-Source-KI-Ökosystem](docs/open-source-ai-ecosystem-fa.md)** — Praxisleitfaden zu Agenten (OpenClaw, Hermes, AutoGPT), lokaler Inferenz (Ollama, llama.cpp), Automatisierung (n8n), LLM-Anwendungen (Dify), RAG (RAGFlow), Web-Extraktion (Firecrawl), Coding-Agenten (OpenCode) und Lernressourcen (Awesome LLM Apps, Awesome AI Tools, Prompts.chat).
 - **[Ausgewählte Ressourcen](docs/curated-resources-fa.md)** — Open-Source-Werkzeuge und Projekte für Codex, Three.js, Blender, Remotion, Manim und MCP.
 - **[Computer Vision und Smart Water](docs/computer-vision-and-smart-water-fa.md)** — Referenzarchitektur, visuelle Überwachung, GIS, IoT und Evaluationsmetriken.
 - **[KI-Sicherheit und Qualitätssicherung](docs/evaluation-security-quality-fa.md)** — Modellevaluation, Agentensicherheit, Tests und Release-Checklisten.

@@ -47,6 +47,10 @@ Der [Dokumentationsindex](docs/README.md) ordnet Leitfäden, Projektanalysen und
 
 > Die ausführlichen technischen Artikel sind derzeit überwiegend auf Persisch verfügbar. Das Portfolio-README gibt es in zehn Sprachen; Fachübersetzungen werden ergänzt, sobald ihre technische Richtigkeit geprüft werden kann.
 
+## Profil und organisches Wachstum
+
+[Leitfaden für Profileinstellungen und organisches Wachstum](docs/profile-growth-plan.md)
+
 ## Grundsätze
 
 - Nützliche Lösungen bauen und Demos nicht mit produktionsreifen Systemen verwechseln.

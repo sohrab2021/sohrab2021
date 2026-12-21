@@ -40,7 +40,7 @@
 مجموعه‌ای از راهنماهای فارسی درباره مهندسی هوش مصنوعی، ابزارهای متن‌باز، بینایی ماشین و استقرار امن؛ با تمرکز بر کاربرد عملی و ارجاع به منابع اصلی.
 
 - **[راهنمای مهندسی AI](docs/ai-engineering-playbook-fa.md)** — گردش‌کار عامل‌های کدنویس، پرامپت، طراحی وب، RAG و توسعه مرحله‌ای.
-- **[زیست‌بوم ابزارهای متن‌باز هوش مصنوعی](docs/open-source-ai-ecosystem-fa.md)** — بررسی OpenClaw، Hermes، AutoGPT، Ollama، n8n، Dify، RAGFlow، Firecrawl و OpenCode.
+- **[زیست‌بوم ابزارهای متن‌باز هوش مصنوعی](docs/open-source-ai-ecosystem-fa.md)** — راهنمای عامل‌ها (OpenClaw، Hermes، AutoGPT)، اجرای محلی مدل (Ollama و llama.cpp)، اتوماسیون (n8n)، ساخت برنامه LLM (Dify)، RAG (RAGFlow)، استخراج وب (Firecrawl)، عامل کدنویسی (OpenCode) و منابع آموزشی (Awesome LLM Apps، Awesome AI Tools و Prompts.chat).
 - **[منابع منتخب](docs/curated-resources-fa.md)** — ابزارها و پروژه‌های متن‌باز برای Codex، Three.js، Blender، Remotion، Manim و MCP.
 - **[بینایی ماشین و آب هوشمند](docs/computer-vision-and-smart-water-fa.md)** — معماری مرجع، پایش تصویری، GIS، IoT و معیارهای ارزیابی.
 - **[امنیت و کنترل کیفیت AI](docs/evaluation-security-quality-fa.md)** — ارزیابی مدل، امنیت عامل‌ها، تست و چک‌لیست انتشار.

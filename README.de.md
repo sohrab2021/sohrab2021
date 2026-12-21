@@ -53,6 +53,9 @@ Eine Sammlung praxisorientierter Leitfäden zu KI-Engineering, Open-Source-Werkz
 
 - **[CineMoy — Leitfaden in 10 Sprachen](docs/projects/cinemoy/README.md)** — eine unabhängig erstellte, mehrsprachige Übersicht eines plattformübergreifenden Media-Players mit Funktionen, unterstützten Umgebungen, Installationshinweisen, Datenschutzaspekten und Link zum Originalprojekt. Dies ist ein Leitfaden, kein offizielles CineMoy-Repository und kein offizieller Fork.
 
+
+- **[OpenPencil — unabhängige technische Bewertung](docs/projects/open-pencil/README.de.md)** · [English](docs/projects/open-pencil/README.md) · [فارسی](docs/projects/open-pencil/technical-audit-fa.md) — Funktionen, Figma-Kompatibilität, RTL/Schriften, Datenschutz, Lizenzen und praktische Prüfpunkte.
+
 - **[OpenPencil — unabhängige technische Übersicht](docs/projects/open-pencil/README.md)** — eine unabhängige Bewertung des KI-nativen Design-Editors mit Fokus auf Funktionen, Figma-Kompatibilität, RTL-/Schriftprobleme, Lizenzen und praktische Tests. Die ausführliche technische Prüfung ist auf Persisch verfügbar.
 
 ## Aktuelle Themen

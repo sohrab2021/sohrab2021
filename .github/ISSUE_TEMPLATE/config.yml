@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation and project index
+    url: https://github.com/sohrab2021/sohrab2021/blob/main/docs/README.md
+    about: Check existing guides and project reviews before opening an issue.
+  - name: Contribution guidelines
+    url: https://github.com/sohrab2021/sohrab2021/blob/main/CONTRIBUTING.md
+    about: Read how to propose corrections and improvements.

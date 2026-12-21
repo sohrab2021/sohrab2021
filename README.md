@@ -33,6 +33,10 @@ I enjoy building practical software and exploring how modern technologies can so
 | [Telegram AI Agent](https://github.com/sohrab2021/talk-to-girlfriend-ai) | An experimental Telegram assistant exploring AI and semantic retrieval. |
 | [V2Ray for Doprax](https://github.com/sohrab2021/V2ray-for-Doprax) | A deployment-oriented repository for a V2Ray setup on Doprax. |
 
+## Practical Guides
+
+- **[راهنمای کاربردی مهندسی AI (فارسی)](docs/ai-engineering-playbook-fa.md)** — گزیده منابع و الگوهای عملی برای توسعه وب، عامل‌ها، RAG، بینایی ماشین و بازبینی کد.
+
 ## Currently Exploring
 
 - Practical AI agent architectures and tool integrations

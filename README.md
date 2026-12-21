@@ -47,6 +47,10 @@ Start with the [documentation index](docs/README.md). It groups guides, project 
 
 > Most in-depth engineering articles are currently written in Persian. The top-level portfolio is available in ten languages; translations of individual technical guides will be added when they can be reviewed for technical accuracy.
 
+## Profile growth
+
+See the [GitHub profile setup and organic growth plan](docs/profile-growth-plan.md) for account settings, pin strategy, and a practical promotion checklist.
+
 ## Principles
 
 - Build useful things; do not confuse demos with production systems.

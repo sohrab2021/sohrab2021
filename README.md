@@ -35,6 +35,10 @@ I enjoy building practical software and exploring how modern technologies can so
 | [Telegram AI Agent](https://github.com/sohrab2021/talk-to-girlfriend-ai) | An experimental Telegram assistant exploring AI and semantic retrieval. |
 | [V2Ray for Doprax](https://github.com/sohrab2021/V2ray-for-Doprax) | A deployment-oriented repository for a V2Ray setup on Doprax. |
 
+## Website & Product Launch Video Skill
+
+- **[Launch Video Skill](docs/launch-video/README.md)** — multilingual workflow for evidence-based product films with real UI capture, original motion direction, privacy safeguards, licensed assets, and verified MP4 delivery. Available in 10 languages.
+
 ## Practical AI & Engineering Guides
 
 A collection of practical guides covering AI engineering, open-source tools, computer vision, and secure deployment. Detailed technical articles are currently available primarily in Persian.

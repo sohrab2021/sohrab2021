@@ -26,6 +26,11 @@ These are independent research documents. They are not official documentation, e
 - [Launch Video Skill](launch-video/README.md) — a multilingual workflow for product-launch videos.
 - [Launch Video attribution](launch-video/ATTRIBUTION.md) — source and attribution notes.
 
+## Profile and community
+
+- [GitHub profile setup and organic growth plan (English)](profile-growth-plan.md)
+- [راهنمای تنظیم پروفایل و رشد ارگانیک (فارسی)](profile-growth-plan-fa.md)
+
 ## Editorial standards
 
 - Prefer upstream documentation and reproducible evidence.

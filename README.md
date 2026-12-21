@@ -53,6 +53,8 @@ A collection of practical guides covering AI engineering, open-source tools, com
 
 - **[CineMoy — 10-language guide](docs/projects/cinemoy/README.md)** — an independently written, multilingual overview of a cross-platform media player, including its features, supported environments, setup references, privacy considerations, and links to the upstream project. This is a guide, not a fork or official CineMoy release.
 
+- **[CineMoy — Technical Audit](docs/projects/cinemoy/technical-audit-fa.md)** — static code review with prioritized security, Docker persistence, streaming, and CI recommendations; includes a maintainer-ready summary.
+
 ## Currently Exploring
 
 - Practical AI agent architectures and tool integrations

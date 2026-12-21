@@ -49,6 +49,10 @@ A collection of practical guides covering AI engineering, open-source tools, com
 - **[Computer Vision & Smart Water](docs/computer-vision-and-smart-water-fa.md)** — reference architecture, visual monitoring, GIS, IoT, and evaluation metrics.
 - **[AI Security & Quality](docs/evaluation-security-quality-fa.md)** — model evaluation, agent security, testing, and release checklists.
 
+## Open-Source Project Reviews
+
+- **[CineMoy — 10-language guide](docs/projects/cinemoy/README.md)** — an independently written, multilingual overview of a cross-platform media player, including its features, supported environments, setup references, privacy considerations, and links to the upstream project. This is a guide, not a fork or official CineMoy release.
+
 ## Currently Exploring
 
 - Practical AI agent architectures and tool integrations

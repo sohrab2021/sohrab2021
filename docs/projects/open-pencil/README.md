@@ -3,9 +3,11 @@
 > Independent documentation and technical review. This is not the official project, a fork, or an endorsement by its maintainers.
 
 **Reviewed:** 21 December 2026  
+**Latest stable release observed:** `v0.18.0` (6 December 2026); newer pre-release: `v0.19.0-beta.2` (20 December 2026)  
 **Upstream:** [open-pencil/open-pencil](https://github.com/open-pencil/open-pencil)  
 **Website:** [openpencil.dev](https://openpencil.dev)  
-**Detailed Persian audit:** [technical-audit-fa.md](technical-audit-fa.md)
+**Detailed Persian audit:** [technical-audit-fa.md](technical-audit-fa.md)  
+**Deutsche Ãœbersicht:** [README.de.md](README.de.md)
 
 ## What it is
 
@@ -49,6 +51,10 @@ Support varies by format, model, provider, and environment. File-format support 
 
 A separate project with a similar name exists at [ZSeven-W/openpencil](https://github.com/ZSeven-W/openpencil). Do not assume the two repositories, teams, formats, or installation instructions are interchangeable. This review concerns only [open-pencil/open-pencil](https://github.com/open-pencil/open-pencil).
 
+## Release-channel note
+
+At the review date, GitHub's latest stable release endpoint returned `v0.18.0`; `v0.19.0-beta.2` was a newer pre-release. Do not treat a beta as the latest stable version.
+
 ## Verdict
 
 OpenPencil is worth evaluating for AI-assisted design, prototyping, and programmable design workflows. It should not be treated as a drop-in replacement for a production Figma workflow until representative files pass import/export, typography, RTL, collaboration, and recovery tests.
@@ -69,4 +75,4 @@ For Persian-language work, keep backups and validate the complete text pipelineâ
 
 ---
 
-*This is an independent snapshot based on public repository metadata, README documentation, visible source structure, and linked issues as of the review date. Status may change. No changes were made to the upstream source code.*
+*Method: compared the upstream README and license files, GitHub repository metadata and release data, linked issue states, and selected visible source areas. This is not a full source-code audit or hands-on test across all operating systems and Figma files. This is an independent snapshot based on public repository metadata, README documentation, visible source structure, and linked issues as of the review date. Status may change. No changes were made to the upstream source code.*

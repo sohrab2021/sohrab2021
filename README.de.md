@@ -58,3 +58,5 @@ Der [Dokumentationsindex](docs/README.md) ordnet Leitfäden, Projektanalysen und
 ## Mitwirken
 
 Fehlerhafte Links, veraltete Informationen oder konkrete Verbesserungsvorschläge? Bitte ein [Issue eröffnen](https://github.com/sohrab2021/sohrab2021/issues) oder [CONTRIBUTING.md](CONTRIBUTING.md) lesen. Besonders willkommen sind nachvollziehbare, belegte Hinweise.
+
+[Brand- und Designleitfaden](BRAND.md) · [Mitwirken](CONTRIBUTING.md)

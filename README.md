@@ -7,6 +7,8 @@
 
 **Turning ideas into practical, real-world software.**
 
+[English](README.md) · [فارسی](README.fa.md) · [Deutsch](README.de.md)
+
 [GitHub](https://github.com/sohrab2021) · [Repositories](https://github.com/sohrab2021?tab=repositories)
 
 </div>
@@ -35,13 +37,13 @@ I enjoy building practical software and exploring how modern technologies can so
 
 ## Practical AI & Engineering Guides
 
-مجموعه‌ای از راهنماهای فارسی و کاربردی درباره مهندسی هوش مصنوعی، عامل‌ها، ابزارهای متن‌باز، بینایی ماشین و استقرار امن؛ با بازنویسی مستقل، پیوند به منابع اصلی و تمرکز بر کاربرد عملی.
+A collection of practical guides covering AI engineering, open-source tools, computer vision, and secure deployment. Detailed technical articles are currently available primarily in Persian.
 
-- **[راهنمای مهندسی AI](docs/ai-engineering-playbook-fa.md)** — workflow عامل‌های کدنویس، پرامپت‌های عملی، طراحی وب، RAG و توسعه مرحله‌ای.
-- **[زیست‌بوم ابزارهای متن‌باز هوش مصنوعی](docs/open-source-ai-ecosystem-fa.md)** — مقایسه و انتخاب OpenClaw، Hermes، AutoGPT، Ollama، n8n، Dify، RAGFlow، Firecrawl و OpenCode؛ همراه با مسیر پیاده‌سازی و نکات امنیتی.
-- **[منابع منتخب](docs/curated-resources-fa.md)** — ابزارها و پروژه‌های متن‌باز برای Codex، Three.js، Blender، Remotion، Manim و MCP.
-- **[بینایی ماشین و آب هوشمند](docs/computer-vision-and-smart-water-fa.md)** — معماری مرجع، پایش تصویری، GIS، IoT و معیارهای ارزیابی.
-- **[امنیت و کنترل کیفیت AI](docs/evaluation-security-quality-fa.md)** — ارزیابی مدل، امنیت عامل‌ها، تست و چک‌لیست انتشار.
+- **[AI Engineering Playbook](docs/ai-engineering-playbook-fa.md)** — coding-agent workflows, prompting, web design, RAG, and iterative development.
+- **[Open-Source AI Ecosystem](docs/open-source-ai-ecosystem-fa.md)** — an applied guide to OpenClaw, Hermes, AutoGPT, Ollama, n8n, Dify, RAGFlow, Firecrawl, and OpenCode.
+- **[Curated Resources](docs/curated-resources-fa.md)** — open-source tools and projects for Codex, Three.js, Blender, Remotion, Manim, and MCP.
+- **[Computer Vision & Smart Water](docs/computer-vision-and-smart-water-fa.md)** — reference architecture, visual monitoring, GIS, IoT, and evaluation metrics.
+- **[AI Security & Quality](docs/evaluation-security-quality-fa.md)** — model evaluation, agent security, testing, and release checklists.
 
 ## Currently Exploring
 

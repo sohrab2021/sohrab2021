@@ -38,6 +38,7 @@ Never invent features, customers, testimonials, metrics, benchmarks, integration
 4. Use official HyperFrames skills, CLI documentation, and component registry.
 5. Build a short draft, then refine timing, typography, transitions, sound, and framing.
 6. Render each requested aspect ratio as a native composition. Do not stretch, crop, or letterbox another ratio to fake it.
+
 If HyperFrames is unavailable, explain the limitation and ask before switching toolchains. Never claim an MP4 exists unless it has been checked.
 
 ## Media rights

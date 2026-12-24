@@ -13,8 +13,11 @@
 | [Manim](https://www.manim.community/) | انیمیشن ریاضی و علمی | ساخت صحنه از کد و خروجی قابل تکرار |
 | [HyperFrames](https://hyperframes.studio/download) | ساخت و بازسازی ویدئو با workflow کدنویسی | مجوز رسانه و امکان اصلاح خروجی |
 | [MCP](https://modelcontextprotocol.io/) | اتصال مدل به ابزار و منابع | حداقل دسترسی، schema و تأیید عملیات |
+| [Positron](https://github.com/posit-dev/positron) | محیط توسعه تخصصی Python/R برای علم داده | Data Explorer، نشست‌های تعاملی، اتصال MCP و مجوز Elastic License 2.0 |
 
 ## پروژه‌های متن‌باز برای مطالعه
+
+- [Positron](https://github.com/posit-dev/positron) — محیط توسعه مبتنی بر Code OSS برای کارهای Python/R، بررسی داده‌ها و اتصال کنترل‌شده عامل‌ها از طریق MCP. برای تحلیل داده و آزمایش مدل مناسب است؛ وابستگی اجباری پروژه‌های تولیدی نیست.
 
 - [OpenShanshui](https://github.com/flowith-ai/OpenShanshui) — نمونه‌ای برای تبدیل تصویرسازی دوبعدی به تجربه سه‌بعدی با Blender و کد.
 - [Codex](https://github.com/openai/codex) — بررسی معماری عامل کدنویس و نحوه تعامل آن با محیط توسعه.

@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" alt="Sohrab — IA aplicada, ingeniería de software y proyectos de código abierto" width="100%">
 
 # Sohrab
-### Ingeniero de software · Creador de IA aplicada · Investigación open source
+**Ingeniero de software · Creador de IA aplicada · Investigación open source**
 
 **Ingeniería práctica, experimentación responsable y tecnología útil.**
 

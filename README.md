@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" alt="Sohrab — Applied AI, software engineering and open-source projects" width="100%">
 
 # Sohrab
-### Software Engineer · Applied AI Builder · Open-Source Research
+**Software Engineer · Applied AI Builder · Open-Source Research**
 
 **Practical engineering, thoughtful experimentation, and useful technology.**
 
@@ -20,6 +20,32 @@
 A curated portfolio and knowledge base by **Sohrab**: practical AI and software-engineering notes, independent open-source project reviews, reusable workflows, and multilingual documentation.
 
 This repository is a collection of guides and research—not a claim that every project discussed here is owned, maintained, or officially endorsed by me. Original authors and upstream repositories are credited wherever relevant.
+
+## Mission
+
+Build practical, open tools and share what is learned from them, so
+people anywhere can reuse, adapt, and improve them for peaceful,
+everyday problems — a small business keeping its customers, a city
+watching its water, a learner finding a clear path into AI
+engineering. Nothing here is presented as more than it is: demos are
+labelled as demos, limits and licences are stated, and credit stays
+with the original authors. If a guide or project helps you solve a
+real problem, that is the point.
+
+## Start here
+
+- **Want to run something useful?** [cafe-loyalty-bot-](https://github.com/sohrab2021/cafe-loyalty-bot-)
+  solves loyalty points, rewards, and orders for a cafe, self-hosted
+  on infrastructure you control.
+- **Working on water or city data?** [smart.city.ai.platform](https://github.com/sohrab2021/smart.city.ai.platform)
+  is a decision-support MVP for water assets, sensors, and alerts —
+  never a control system for critical equipment.
+- **Learning applied AI?** Start with the [documentation index](docs/README.md),
+  then the [AI Engineering Playbook](docs/ai-engineering-playbook-fa.md)
+  (Persian, with the top-level portfolio in ten languages).
+- **Want to contribute?** Read [CONTRIBUTING.md](CONTRIBUTING.md) and
+  the [Code of Conduct](CODE_OF_CONDUCT.md), then pick a small task
+  from the [open issues](https://github.com/sohrab2021/sohrab2021/issues).
 
 ## Focus areas
 
@@ -104,4 +130,4 @@ Good entry points for new contributors:
 
 </div>
 
-[Brand guide](BRAND.md) · [Contribution guide](CONTRIBUTING.md)
+[Brand guide](BRAND.md) · [Contribution guide](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [MIT License](LICENSE)

@@ -55,8 +55,9 @@ Start with the [documentation index](docs/README.md). It groups guides, project 
 ## Translation status
 
 The Persian README is currently the most complete version; the English
-version is complete as well. Other translations are summaries until they
-are reviewed against the Persian/English text.
+and Spanish versions are complete as well (Spanish reviewed against the
+Persian/English text on 2026-12-27). Other translations are summaries
+until they are reviewed.
 
 | Language | File | Status |
 |---|---|---|
@@ -64,7 +65,7 @@ are reviewed against the Persian/English text.
 | English | [README.md](README.md) | Complete |
 | Deutsch | [README.de.md](README.de.md) | Needs review |
 | العربية | [README.ar.md](README.ar.md) | Summary |
-| Español | [README.es.md](README.es.md) | Summary |
+| Español | [README.es.md](README.es.md) | Complete — reviewed 2026-12-27 |
 | Français | [README.fr.md](README.fr.md) | Summary |
 | हिन्दी | [README.hi.md](README.hi.md) | Summary |
 | Português | [README.pt.md](README.pt.md) | Summary |

@@ -11,8 +11,9 @@ YYYY-MM-DD. Minor wording fixes are not listed.
 - Closed duplicate pull request #5 in favour of #6 (same Arabic grammar
   fix for `README.ar.md`); draft PRs #2, #3 and #4 received explicit
   next-step comments.
-- Added a lightweight documentation workflow
-  (`.github/workflows/docs.yml`) that verifies README translations exist
+- Prepared a lightweight documentation workflow in
+  `docs/documentation-ci.md` (to be saved as
+  `.github/workflows/docs.yml`) that verifies README translations exist
   and internal Markdown links resolve.
 - Added featured practical projects and a translation-status table to
   `README.md`.

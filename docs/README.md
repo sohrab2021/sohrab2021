@@ -32,6 +32,13 @@ When updating a guide, refresh its row here in the same pull request and
 keep verified facts, interpretation, and recommendations clearly
 separated.
 
+Link check (2026-12-27, issue #14): every internal link in this index
+and in the five main guides was checked against the repository tree;
+all internal targets exist, the in-page anchors in the Open-Source AI
+Ecosystem guide match its headings, and no freshness date above is
+stale under the three-month rule. External links were not revalidated
+in this pass and remain subject to upstream changes.
+
 ## Next reading
 
 - New to the knowledge base? Start with the

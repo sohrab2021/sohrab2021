@@ -77,6 +77,11 @@ These are independent research documents. They are not official documentation, e
 
 - [GitHub profile setup and organic growth plan (English)](profile-growth-plan.md)
 - [راهنمای تنظیم پروفایل و رشد ارگانیک (فارسی)](profile-growth-plan-fa.md)
+- [Code of Conduct](../CODE_OF_CONDUCT.md) and [MIT License](../LICENSE)
+  — how we work together and how this material may be reused. Upstream
+  material keeps its own licence and attribution.
+- [Documentation CI](documentation-ci.md) — the active checks that verify
+  README translations exist and internal links resolve.
 - [Contribution guide](../CONTRIBUTING.md) — how to suggest corrections,
   resources, and project reviews.
 - [Open issues](https://github.com/sohrab2021/sohrab2021/issues) —

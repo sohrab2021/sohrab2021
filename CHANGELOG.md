@@ -19,3 +19,14 @@ YYYY-MM-DD. Minor wording fixes are not listed.
   `README.md`.
 - Added a guide freshness table and next-reading paths to
   `docs/README.md`.
+- Merged pull requests #6 (Arabic grammar), #2 (`AGENTS.md` agent
+  rules), #3 (Flowith resource mapping, indexed in `docs/README.md`;
+  its duplicate `docs-checks.yml` workflow was removed in favour of
+  the active `docs.yml`), and #4 (Positron in curated resources,
+  rebased past the promptfoo addition).
+- Added an MIT `LICENSE` and a `CODE_OF_CONDUCT.md`, a Mission and
+  Start-here section to the English and Persian READMEs, the featured
+  practical projects and translation-status table to the Persian
+  README (which previously lacked them despite being described as the
+  most complete version), and fixed the h1-to-h3 heading skip in the
+  English, Persian, German, and Spanish READMEs.

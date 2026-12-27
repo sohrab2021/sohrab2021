@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" alt="Sohrab — Software Engineering, Applied AI and Open Source" width="100%">
 
 # Sohrab
-### Software Engineer · Applied-AI-Entwickler · Open-Source-Research
+**Software Engineer · Applied-AI-Entwickler · Open-Source-Research**
 
 **Praxisorientierte Entwicklung, sorgfältige Experimente und nützliche Technologie.**
 

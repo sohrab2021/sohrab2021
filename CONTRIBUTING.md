@@ -1,6 +1,9 @@
 # Contributing
 
-Thank you for helping improve this knowledge base.
+Thank you for helping improve this knowledge base. By participating
+you agree to the [Code of Conduct](CODE_OF_CONDUCT.md). Contributions
+to this repository are accepted under the [MIT License](LICENSE);
+material credited to upstream authors remains under its own licence.
 
 ## What is welcome
 

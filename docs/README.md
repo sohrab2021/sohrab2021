@@ -9,6 +9,7 @@ Welcome to the documentation hub. This repository combines practical engineering
 | [AI Engineering Playbook](ai-engineering-playbook-fa.md) | Coding agents, prompting, web engineering, RAG, iterative delivery | Persian |
 | [Open-Source AI Ecosystem](open-source-ai-ecosystem-fa.md) | Agents, local models, automation, RAG, web extraction | Persian |
 | [Curated Resources](curated-resources-fa.md) | Selected tools and learning resources | Persian |
+| [Flowith Resource Mapping](flowith-resource-mapping-fa.md) | Staged mapping of Flowith Astra resources to Sohrab repositories, with licensing and CI gates | Persian |
 | [Computer Vision & Smart Water](computer-vision-and-smart-water-fa.md) | Vision, GIS, IoT, monitoring architecture | Persian |
 | [AI Security & Quality](evaluation-security-quality-fa.md) | Evaluation, agent security, testing, release checklists | Persian |
 

@@ -32,6 +32,11 @@ This repository is a collection of guides and research—not a claim that every 
 | Self-hosted infrastructure | Linux, Docker, automation, deployment, and operational checklists |
 | Open-source research | Independent technical reviews, project comparisons, and learning resources |
 
+## Featured practical projects
+
+- **[cafe-loyalty-bot-](https://github.com/sohrab2021/cafe-loyalty-bot-)** — a self-hosted Python Telegram bot for cafe loyalty programs: points, rewards, customer menu, cart and orders, admin/CRM tools, SQLite persistence, Docker deployment, and a customer-facing interface in 10 languages. Status: usable; run it on infrastructure you control.
+- **[smart.city.ai.platform](https://github.com/sohrab2021/smart.city.ai.platform)** — a modular smart-city AI platform starting with water and dams: FastAPI services for assets, sensors and telemetry, PostgreSQL storage, threshold alerts, a dashboard, GeoJSON output, and optional MQTT ingestion. Status: version 0.2 water-data MVP; decision support only, never a control system for critical equipment.
+
 ## Featured work
 
 - **[AI Engineering Playbook](docs/ai-engineering-playbook-fa.md)** — practical workflows for coding agents, prompting, web development, RAG, and iterative delivery.
@@ -43,9 +48,28 @@ This repository is a collection of guides and research—not a claim that every 
 
 ## Browse the knowledge base
 
-Start with the [documentation index](docs/README.md). It groups guides, project reviews, and reusable resources by topic.
+Start with the [documentation index](docs/README.md). It groups guides, project reviews, and reusable resources by topic. Notable updates are recorded in the [changelog](CHANGELOG.md).
 
 > Most in-depth engineering articles are currently written in Persian. The top-level portfolio is available in ten languages; translations of individual technical guides will be added when they can be reviewed for technical accuracy.
+
+## Translation status
+
+The Persian README is currently the most complete version; the English
+version is complete as well. Other translations are summaries until they
+are reviewed against the Persian/English text.
+
+| Language | File | Status |
+|---|---|---|
+| فارسی (Persian) | [README.fa.md](README.fa.md) | Complete — most complete version |
+| English | [README.md](README.md) | Complete |
+| Deutsch | [README.de.md](README.de.md) | Needs review |
+| العربية | [README.ar.md](README.ar.md) | Summary |
+| Español | [README.es.md](README.es.md) | Summary |
+| Français | [README.fr.md](README.fr.md) | Summary |
+| हिन्दी | [README.hi.md](README.hi.md) | Summary |
+| Português | [README.pt.md](README.pt.md) | Summary |
+| Русский | [README.ru.md](README.ru.md) | Summary |
+| 简体中文 | [README.zh-CN.md](README.zh-CN.md) | Summary |
 
 ## Profile growth
 
@@ -62,6 +86,12 @@ See the [GitHub profile setup and organic growth plan](docs/profile-growth-plan.
 ## Contribute or suggest a project
 
 Found a broken link, outdated detail, useful project, or technical correction? Please open an [issue](https://github.com/sohrab2021/sohrab2021/issues) or read [CONTRIBUTING.md](CONTRIBUTING.md). Specific, evidence-backed suggestions are especially welcome.
+
+Good entry points for new contributors:
+
+- Pick a small, scoped task from the [open issues](https://github.com/sohrab2021/sohrab2021/issues), especially ones labelled `good first issue`.
+- Review a [translation](#translation-status) against the Persian or English README.
+- Check links and freshness dates in the [documentation index](docs/README.md) and report anything stale with a source.
 
 ---
 

@@ -1,0 +1,61 @@
+name: Documentation checks
+
+on:
+  pull_request:
+    paths:
+      - "**/*.md"
+      - ".github/workflows/docs.yml"
+  push:
+    branches: [main]
+    paths:
+      - "**/*.md"
+      - ".github/workflows/docs.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verify README translations exist
+        run: |
+          missing=0
+          for f in README.md README.fa.md README.de.md README.ar.md README.es.md README.fr.md README.hi.md README.pt.md README.ru.md README.zh-CN.md; do
+            if [ ! -f "$f" ]; then echo "Missing $f"; missing=1; fi
+          done
+          exit $missing
+
+      - name: Check internal Markdown links
+        run: |
+          python3 - <<'PY'
+          import os, re, sys, urllib.parse
+          link_re = re.compile(r'\[[^\]]*\]\(([^)]+)\)')
+          broken = []
+          for root, dirs, files in os.walk('.'):
+              if '.git' in dirs:
+                  dirs.remove('.git')
+              for name in files:
+                  if not name.endswith('.md'):
+                      continue
+                  path = os.path.join(root, name)
+                  with open(path, encoding='utf-8', errors='ignore') as fh:
+                      text = fh.read()
+                  for target in link_re.findall(text):
+                      target = target.strip().strip('<>')
+                      if not target or target.startswith(('#', 'http://', 'https://', 'mailto:')):
+                          continue
+                      target = urllib.parse.unquote(target.split('#')[0].split(' ')[0])
+                      if not target:
+                          continue
+                      resolved = os.path.normpath(os.path.join(root, target))
+                      if not os.path.exists(resolved):
+                          broken.append(f'{path} -> {target}')
+          if broken:
+              print('Broken internal links:')
+              print('\n'.join(broken))
+              sys.exit(1)
+          print('All internal Markdown links resolve.')
+          PY

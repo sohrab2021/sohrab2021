@@ -71,6 +71,7 @@ real problem, that is the point.
 - **[CineMoy project review](docs/projects/cinemoy/README.md)** — an independent multilingual overview and technical audit of the upstream project.
 - **[OpenPencil project review](docs/projects/open-pencil/README.md)** — an independent review covering capabilities, interoperability, RTL, privacy, licensing, and validation.
 - **[Launch Video Skill](docs/launch-video/README.md)** — a multilingual workflow for evidence-led product videos and verified delivery.
+- **[Professional Profile](docs/professional-profile.md)** — public-facing career positioning and verified LinkedIn experience wording.
 
 ## Browse the knowledge base
 
